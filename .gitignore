@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Logs and reports
+logs/
+*.log
+raport_api.html
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
